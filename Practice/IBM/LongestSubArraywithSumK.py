@@ -48,3 +48,24 @@ for i in range(N):
 
 print(max_length)
 
+
+# using for nested loop (recommended approach for easy to understand)
+
+array = [10, 5, 2, 7, 1, 9]
+K = 9
+
+max_len = 0
+
+for i in range(len(array)):
+    current_sum = 0
+
+    for j in range(i, len(array)):
+        current_sum += array[j]
+
+        if current_sum == K:
+            length = j - i + 1
+
+            if length > max_len:
+                max_len = length
+
+print(max_len)
