@@ -5,7 +5,8 @@
 # - Selling it on a later day.
 # You can buy and sell only once.
 
-# Example 1
+# Example 
+
 # Input:
 # N = 6
 # 7 1 5 3 6 4
