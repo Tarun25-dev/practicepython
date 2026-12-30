@@ -1,7 +1,6 @@
 # Given a string, find the length of the longest substring that contains no repeated characters.
 
 # A substring means characters must be continuous (next to each other).
-# Examples
 
 # Example 1
 # Input:  "abcabcbb"
